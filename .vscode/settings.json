@@ -14,7 +14,7 @@
     "CRS.RenameWithGit": true,
     //"CRS.RemovePrefixFromFilename": true,
     "editor.formatOnSave": true,
-    "CRS.ObjectNamePrefix": "LDR_",
+    "CRS.ObjectNameSuffix": "_LDR",
     "alOutline.codeActionsOnSave": [
         "SortProperties",
         "SortVariables",

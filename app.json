@@ -1,6 +1,6 @@
 {
-  "id": "205359b2-020e-4ed1-89f1-61e55a423585",
-  "name": "LIDERIT-MAD-Practicas",
+  "id": "205359b2-020e-4ed1-89f1-61e55a423586",
+  "name": "LIDERIT-MAD-Practicas2",
   "publisher": "LiderIT",
   "version": "1.0.0.0",
   "brief": "",
@@ -16,8 +16,8 @@
   "application": "26.0.0.0",
   "idRanges": [
     {
-      "from": 50000,
-      "to": 50200
+      "from": 52000,
+      "to": 53000
     }
   ],
   "features": [
