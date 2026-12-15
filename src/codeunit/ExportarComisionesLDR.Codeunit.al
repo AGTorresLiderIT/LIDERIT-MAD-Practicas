@@ -14,22 +14,22 @@ codeunit 52002 "Exportar Comisiones_LDR"
         NombreCliente: Text;
     begin
 
-        ExcelBuffer.CreateNewBook('Movimientos');
+        ExcelBuffer.CreateNewBook(SheetNameTxt);
 
 
         ExcelBuffer.NewRow();
-        ExcelBuffer.AddColumn('Fecha registro', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Tipo documento', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Nº documento', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Vendedor', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Nombre vendedor', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Cliente', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Nombre cliente', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Base', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('%', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Comisión', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Liquidado', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
-        ExcelBuffer.AddColumn('Nº liquidación', false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(PostingDateTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(DocumentTypeTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(DocumentNoTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(SalespersonTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(SalespersonNameTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(CustomerTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(CustomerNameTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(BaseTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(PctTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(CommissionTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(SettledTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
+        ExcelBuffer.AddColumn(SettlementNoTxt, false, '', true, false, false, '', ExcelBuffer."Cell Type"::Text);
 
         if CommissionEntry.FindSet() then
             repeat
@@ -57,9 +57,25 @@ codeunit 52002 "Exportar Comisiones_LDR"
 
             until CommissionEntry.Next() = 0;
 
-        ExcelBuffer.WriteSheet('Movimientos de comisión', CompanyName(), UserId());
+        ExcelBuffer.WriteSheet(SheetNameTxt, CompanyName(), UserId());
         ExcelBuffer.CloseBook();
-        ExcelBuffer.SetFriendlyFilename('Movimientos_Comision');
+        ExcelBuffer.SetFriendlyFilename(FileNameTxt);
         ExcelBuffer.OpenExcel();
     end;
+
+    var
+        PostingDateTxt: Label 'Posting Date', Comment = 'ESP="Fecha registro"';
+        DocumentTypeTxt: Label 'Document Type', Comment = 'ESP="Tipo documento"';
+        DocumentNoTxt: Label 'Document No.', Comment = 'ESP="Nº documento"';
+        SalespersonTxt: Label 'Salesperson', Comment = 'ESP="Vendedor"';
+        SalespersonNameTxt: Label 'Salesperson Name', Comment = 'ESP="Nombre vendedor"';
+        CustomerTxt: Label 'Customer', Comment = 'ESP="Cliente"';
+        CustomerNameTxt: Label 'Customer Name', Comment = 'ESP="Nombre cliente"';
+        BaseTxt: Label 'Base', Comment = 'ESP="Base"';
+        PctTxt: Label '%', Comment = 'ESP="%"';
+        CommissionTxt: Label 'Commission', Comment = 'ESP="Comisión"';
+        SettledTxt: Label 'Settled', Comment = 'ESP="Liquidado"';
+        SettlementNoTxt: Label 'Settlement No.', Comment = 'ESP="Nº liquidación"';
+        SheetNameTxt: Label 'Commission Entries', Comment = 'ESP="Movimientos de comisión"';
+        FileNameTxt: Label 'Commission_Entries', Comment = 'ESP="Movimientos_Comision"';
 }

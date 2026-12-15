@@ -1,5 +1,6 @@
 namespace LIDERITMADPracticas.LIDERITMADPracticas;
 using System.Threading;
+using Microsoft.Sales.Setup;
 using Microsoft.CRM.Team;
 
 codeunit 52004 "Commission Settlement JQ_LDR"
@@ -18,6 +19,8 @@ codeunit 52004 "Commission Settlement JQ_LDR"
         Vendedor: Record "Salesperson/Purchaser";
         SettleCommissions: Codeunit SettleCommissions_LDR;
         Log: Record "Commission Process Log_LDR";
+        SalesSetup: Record "Sales & Receivables Setup"; // NUEVO (punto 5)
+        CommissionEntry: Record "Commission Entry_LDR"; // NUEVO (punto 6)
         MensajeAviso: Text;
         RunId: Guid;
         Start: DateTime;
@@ -31,33 +34,59 @@ codeunit 52004 "Commission Settlement JQ_LDR"
         //Comprobacion parameter string
 
         Parametros := UpperCase(Rec."Parameter String");
+
+        if Parametros = '' then
+            Parametros := 'FACTURA=SI;DIAS=0';
+
         Separador := StrPos(Parametros, ';');
 
         if Separador = 0 then begin
-            Error('Falta el parametro DIAS');
+            Error(DaysMissingErr);
         end else begin
             Factura := CopyStr(Parametros, 1, Separador - 1);
             DiasTexto := CopyStr(Parametros, Separador + 1);
 
             if CopyStr(DiasTexto, 1, 5) <> 'DIAS=' then
-                Error('Formato incorrecto. Usa FACTURA=SI;DIAS=0.');
+                Error(WrongFormatErr);
 
             if not Evaluate(Dias, CopyStr(DiasTexto, 6)) then
-                Error('DIAS debe ser un numero.');
+                Error(DaysNotNumberErr);
 
             if Dias < 0 then
-                Error('DIAS no puede ser negativo.');
+                Error(DaysNegativeErr);
         end;
 
         if (Factura <> 'FACTURA=SI') and (Factura <> 'FACTURA=NO') then
-            Error('FACTURA debe ser SI o NO.');
+            Error(InvoiceValueErr);
 
 
         //Ultimo dia del anterior mes
         FechaHasta := CalcDate('<-CM-1D>', Today()) - Dias;
 
-        MensajeAviso := 'AVISO: El vendedor no tiene proveedor o no tiene importe total';
+        SalesSetup.Get();
+        if SalesSetup."N serie liquidacion comisiones_LDR" = '' then
+            Error(NoSeriesMissingErr);
+        if (Factura = 'FACTURA=SI') and (SalesSetup."Cuenta comisiones_LDR" = '') then
+            Error(AccountMissingErr);
+
+        MensajeAviso := NoInvoiceWarningMsg;
         RunId := CreateGuid();
+
+        // NUEVO (punto 6): si no hay nada pendiente, se deja constancia y se termina
+        CommissionEntry.SetRange(Liquidated, false);
+        CommissionEntry.SetFilter("Posting Date", '<=%1', FechaHasta);
+        CommissionEntry.SetFilter("Salesperson Code", '<>%1', '');   // ← NUEVA: solo los que tienen vendedor
+        if CommissionEntry.IsEmpty() then begin
+            Log.Init();
+            Log."Run ID" := RunId;
+            Log."Start Date-Time" := CurrentDateTime();
+            Log."End Date-Time" := CurrentDateTime();
+            Log.Status := Log.Status::Aviso;
+            Log.Message := NoPendingCommissionsMsg;
+            Log."User ID" := CopyStr(UserId(), 1, 50);
+            Log.Insert();
+            exit;
+        end;
 
         if Vendedor.FindSet() then
             repeat
@@ -96,4 +125,15 @@ codeunit 52004 "Commission Settlement JQ_LDR"
 
 
     end;
+
+    var
+        DaysMissingErr: Label 'The DIAS parameter is missing. Use FACTURA=SI;DIAS=0.', Comment = 'ESP="Falta el parámetro DIAS. Use FACTURA=SI;DIAS=0."';
+        WrongFormatErr: Label 'Wrong format. Use FACTURA=SI;DIAS=0.', Comment = 'ESP="Formato incorrecto. Use FACTURA=SI;DIAS=0."';
+        DaysNotNumberErr: Label 'DIAS must be a number.', Comment = 'ESP="DIAS debe ser un número."';
+        DaysNegativeErr: Label 'DIAS cannot be negative.', Comment = 'ESP="DIAS no puede ser negativo."';
+        InvoiceValueErr: Label 'FACTURA must be SI or NO.', Comment = 'ESP="FACTURA debe ser SI o NO."';
+        NoSeriesMissingErr: Label 'The commission settlement number series is missing in the sales setup.', Comment = 'ESP="Falta la serie de liquidaciones en la configuración de ventas."';
+        AccountMissingErr: Label 'The commission account is missing in the sales setup.', Comment = 'ESP="Falta la cuenta de comisiones en la configuración de ventas."';
+        NoInvoiceWarningMsg: Label 'Settled without invoice: the salesperson has no valid vendor or the total is not positive.', Comment = 'ESP="Liquidado sin factura: el vendedor no tiene un proveedor válido o el total no es positivo."';
+        NoPendingCommissionsMsg: Label 'No pending commissions.', Comment = 'ESP="Sin comisiones pendientes."';
 }

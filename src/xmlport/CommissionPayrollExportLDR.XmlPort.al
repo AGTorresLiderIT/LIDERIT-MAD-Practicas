@@ -8,7 +8,7 @@ xmlport 52001 "Commission Payroll Export_LDR"
     TextEncoding = UTF8;
 
 
-    Caption = 'Commission Payroll Export';
+    Caption = 'Commission Payroll Export', Comment = 'ESP="Exportación de comisiones para nóminas"';
     schema
     {
         textelement(Root)

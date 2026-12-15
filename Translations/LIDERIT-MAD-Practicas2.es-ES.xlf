@@ -1,0 +1,1067 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="es-ES" original="LIDERIT-MAD-Practicas2">
+    <body>
+      <group id="body">
+        <trans-unit id="Codeunit 2524276754 - NamedType 3309144540" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The commission account is missing in the sales setup.</source>
+          <target state="translated">Falta la cuenta de comisiones en la configuración de ventas.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Falta la cuenta de comisiones en la configuración de ventas."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType AccountMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2524276754 - NamedType 3083181794" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The DIAS parameter is missing. Use FACTURA=SI;DIAS=0.</source>
+          <target state="translated">Falta el parámetro DIAS. Use FACTURA=SI;DIAS=0.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Falta el parámetro DIAS. Use FACTURA=SI;DIAS=0."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType DaysMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2524276754 - NamedType 2012812667" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DIAS cannot be negative.</source>
+          <target state="translated">DIAS no puede ser negativo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="DIAS no puede ser negativo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType DaysNegativeErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2524276754 - NamedType 2618750984" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DIAS must be a number.</source>
+          <target state="translated">DIAS debe ser un número.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="DIAS debe ser un número."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType DaysNotNumberErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2524276754 - NamedType 2225884897" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FACTURA must be SI or NO.</source>
+          <target state="translated">FACTURA debe ser SI o NO.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="FACTURA debe ser SI o NO."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType InvoiceValueErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2524276754 - NamedType 1641665357" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settled without invoice: the salesperson has no valid vendor or the total is not positive.</source>
+          <target state="translated">Liquidado sin factura: el vendedor no tiene un proveedor válido o el total no es positivo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidado sin factura: el vendedor no tiene un proveedor válido o el total no es positivo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType NoInvoiceWarningMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2524276754 - NamedType 3171898899" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No pending commissions.</source>
+          <target state="translated">Sin comisiones pendientes.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Sin comisiones pendientes."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType NoPendingCommissionsMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2524276754 - NamedType 2579212117" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The commission settlement number series is missing in the sales setup.</source>
+          <target state="translated">Falta la serie de liquidaciones en la configuración de ventas.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Falta la serie de liquidaciones en la configuración de ventas."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType NoSeriesMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2524276754 - NamedType 1534096655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wrong format. Use FACTURA=SI;DIAS=0.</source>
+          <target state="translated">Formato incorrecto. Use FACTURA=SI;DIAS=0.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Formato incorrecto. Use FACTURA=SI;DIAS=0."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Commission Settlement JQ_LDR - NamedType WrongFormatErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 3946528983" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Base</source>
+          <target state="translated">Base</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Base"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType BaseTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 2497553007" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission</source>
+          <target state="translated">Comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType CommissionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 3599302989" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Name</source>
+          <target state="translated">Nombre cliente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nombre cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType CustomerNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 3920859232" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer</source>
+          <target state="translated">Cliente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType CustomerTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 3873843658" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <target state="translated">Nº documento</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº documento"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType DocumentNoTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 3133182353" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <target state="translated">Tipo documento</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Tipo documento"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType DocumentTypeTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 1845236427" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission_Entries</source>
+          <target state="translated">Movimientos_Comision</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Movimientos_Comision"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType FileNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 1797405889" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%</source>
+          <target state="translated">%</target>
+          <note from="Developer" annotates="general" priority="2">ESP="%"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType PctTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 2229563192" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <target state="translated">Fecha registro</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Fecha registro"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType PostingDateTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 608592422" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson Name</source>
+          <target state="translated">Nombre vendedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nombre vendedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType SalespersonNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 3057585447" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson</source>
+          <target state="translated">Vendedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Vendedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType SalespersonTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 2832309621" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settled</source>
+          <target state="translated">Liquidado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType SettledTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 2847562680" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settlement No.</source>
+          <target state="translated">Nº liquidación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº liquidación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType SettlementNoTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3478086921 - NamedType 2967603460" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Entries</source>
+          <target state="translated">Movimientos de comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Movimientos de comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Exportar Comisiones_LDR - NamedType SheetNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 2538349034 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Rate Card</source>
+          <target state="translated">Ficha tarifa de comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ficha tarifa de comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Card Commission Rate_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2538349034 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">General</target>
+          <note from="Developer" annotates="general" priority="2">ESP="General"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Card Commission Rate_LDR - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2538349034 - Control 399775988 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the commission percentage.</source>
+          <target state="translated">Especifica el porcentaje de comisión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el porcentaje de comisión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Card Commission Rate_LDR - Control Commission % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2538349034 - Control 1037119892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the item category of the rate. Leave it blank for the general rate of the salesperson.</source>
+          <target state="translated">Especifica la categoría de producto de la tarifa. Déjela en blanco para la tarifa general del vendedor.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la categoría de producto de la tarifa. Déjela en blanco para la tarifa general del vendedor."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Card Commission Rate_LDR - Control Item Category Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2538349034 - Control 553464652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the salesperson of the rate.</source>
+          <target state="translated">Especifica el vendedor de la tarifa.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el vendedor de la tarifa."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Card Commission Rate_LDR - Control Salesperson Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2538349034 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the rate applies.</source>
+          <target state="translated">Especifica la fecha desde la que se aplica la tarifa.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la fecha desde la que se aplica la tarifa."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Card Commission Rate_LDR - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Entries</source>
+          <target state="translated">Movimientos de comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Movimientos de comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 2341042250 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the line amount without VAT in local currency. It is negative for credit memos.</source>
+          <target state="translated">Especifica el importe de la línea sin IVA en divisa local. Es negativo en los abonos.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el importe de la línea sin IVA en divisa local. Es negativo en los abonos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Base Amount (LCY) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 399775988 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the commission percentage applied.</source>
+          <target state="translated">Especifica el porcentaje de comisión aplicado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el porcentaje de comisión aplicado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Commission % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 3413220098 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the commission amount in local currency.</source>
+          <target state="translated">Especifica el importe de la comisión en divisa local.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el importe de la comisión en divisa local."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Commission Amount (LCY) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer of the sales document.</source>
+          <target state="translated">Especifica el cliente del documento de venta.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el cliente del documento de venta."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Customer No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 2480638018 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the line of the sales document.</source>
+          <target state="translated">Especifica la línea del documento de venta.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la línea del documento de venta."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Document Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 486908828 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the posted sales document.</source>
+          <target state="translated">Especifica el número del documento de venta registrado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el número del documento de venta registrado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Document No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 2363328873 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the entry comes from an invoice or a credit memo.</source>
+          <target state="translated">Especifica si el movimiento viene de una factura o de un abono.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si el movimiento viene de una factura o de un abono."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Document Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the entry.</source>
+          <target state="translated">Especifica el número del movimiento.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el número del movimiento."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the item of the line.</source>
+          <target state="translated">Especifica el producto de la línea.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el producto de la línea."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 3804445884 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the entry has been settled.</source>
+          <target state="translated">Especifica si el movimiento está liquidado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si el movimiento está liquidado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Liquidated - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 3330481650 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the settlement that includes the entry.</source>
+          <target state="translated">Especifica la liquidación que incluye el movimiento.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la liquidación que incluye el movimiento."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Liquidation No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 3710982960 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the posting date of the sales document.</source>
+          <target state="translated">Especifica la fecha de registro del documento de venta.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la fecha de registro del documento de venta."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Posting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 553464652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the salesperson who earns the commission.</source>
+          <target state="translated">Especifica el vendedor que cobra la comisión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el vendedor que cobra la comisión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control Salesperson Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Control 2708250016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the user who posted the document.</source>
+          <target state="translated">Especifica el usuario que registró el documento.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el usuario que registró el documento."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Control User ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Action 1191246055 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exports the entries with the filters of the page to Excel.</source>
+          <target state="translated">Exporta a Excel los movimientos con los filtros de la página.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exporta a Excel los movimientos con los filtros de la página."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Action ExportarExcel_LDR - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Action 1191246055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export to Excel</source>
+          <target state="translated">Exportar a Excel</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exportar a Excel"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Action ExportarExcel_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Action 322644525 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exports the selected entries to a CSV file for payroll.</source>
+          <target state="translated">Exporta los movimientos seleccionados a un fichero CSV para nóminas.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exporta los movimientos seleccionados a un fichero CSV para nóminas."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Action ExportarFichero - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Action 322644525 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export payroll file</source>
+          <target state="translated">Exportar fichero nóminas</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exportar fichero nóminas"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Action ExportarFichero - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Action 4280361868 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finds all entries and documents for the document of the selected line.</source>
+          <target state="translated">Busca todos los movimientos y documentos del documento de la línea seleccionada.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Busca todos los movimientos y documentos del documento de la línea seleccionada."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Action Navegar - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4144747430 - Action 4280361868 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Find entries</source>
+          <target state="translated">Navegar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Navegar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Commission Entries_LDR - Action Navegar - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Process Log</source>
+          <target state="translated">Registro del proceso de comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Registro del proceso de comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 4022852301 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the processing of the salesperson ended.</source>
+          <target state="translated">Especifica cuándo terminó el proceso del vendedor.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuándo terminó el proceso del vendedor."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control End Date-Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the log line.</source>
+          <target state="translated">Especifica el número de la línea del registro.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el número de la línea del registro."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 3080618677 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the warning or error text.</source>
+          <target state="translated">Especifica el texto del aviso o del error.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el texto del aviso o del error."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control Message - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 2565378072 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the run of the job queue. All the lines of the same run have the same ID.</source>
+          <target state="translated">Especifica la ejecución de la cola. Todas las líneas de una misma ejecución tienen el mismo id.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la ejecución de la cola. Todas las líneas de una misma ejecución tienen el mismo id."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control Run ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 553464652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the salesperson processed.</source>
+          <target state="translated">Especifica el vendedor procesado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el vendedor procesado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control Salesperson Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 127113374 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the settlement created.</source>
+          <target state="translated">Especifica la liquidación creada.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la liquidación creada."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control Settlement No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 2484838920 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the processing of the salesperson started.</source>
+          <target state="translated">Especifica cuándo empezó el proceso del vendedor.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuándo empezó el proceso del vendedor."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control Start Date-Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the settlement was correct, has a warning or failed.</source>
+          <target state="translated">Especifica si la liquidación fue correcta, tiene un aviso o falló.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si la liquidación fue correcta, tiene un aviso o falló."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Control 2708250016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the user who ran the process.</source>
+          <target state="translated">Especifica el usuario que ejecutó el proceso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el usuario que ejecutó el proceso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Control User ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Action 776428494 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the settlement of the selected line.</source>
+          <target state="translated">Abre la liquidación de la línea seleccionada.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre la liquidación de la línea seleccionada."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Action AbrirLiquidaciones - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2402442036 - Action 776428494 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Settlement</source>
+          <target state="translated">Abrir liquidación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir liquidación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Process Log - Action AbrirLiquidaciones - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Rates</source>
+          <target state="translated">Tarifas de comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Tarifas de comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - NamedType 1904500221" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The item category does not exist.</source>
+          <target state="translated">La categoría no existe.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="La categoría no existe."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - NamedType CategoryNotFoundTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - NamedType 2991533713" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The date is not valid.</source>
+          <target state="translated">La fecha no es válida.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="La fecha no es válida."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - NamedType DateNotValidTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - NamedType 3874001407" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imported: %1\Modified: %2\With errors: %3</source>
+          <target state="translated">Importadas: %1\Modificadas: %2\Con error: %3</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importadas: %1\Modificadas: %2\Con error: %3" %1 = rows inserted, %2 = rows modified, %3 = rows with errors</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - NamedType ImportResultMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - NamedType 511806700" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No Excel file was found.</source>
+          <target state="translated">No se ha encontrado ningún archivo Excel.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No se ha encontrado ningún archivo Excel."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - NamedType NoFileFoundMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - NamedType 3422148523" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The % is not a number.</source>
+          <target state="translated">El % no es numérico.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El % no es numérico."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - NamedType PctNotNumberTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - NamedType 3248376081" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The % is not between 0 and 100.</source>
+          <target state="translated">El % no está entre 0 y 100.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El % no está entre 0 y 100."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - NamedType PctOutOfRangeTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - NamedType 3501213698" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The salesperson does not exist.</source>
+          <target state="translated">El vendedor no existe.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El vendedor no existe."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - NamedType SalespersonNotFoundTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - NamedType 4273853447" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose the Excel file</source>
+          <target state="translated">Elija el archivo Excel</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Elija el archivo Excel"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - NamedType UploadExcelMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - Control 399775988 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the commission percentage.</source>
+          <target state="translated">Especifica el porcentaje de comisión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el porcentaje de comisión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - Control Commission % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - Control 1037119892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the item category of the rate. Leave it blank for the general rate of the salesperson.</source>
+          <target state="translated">Especifica la categoría de producto de la tarifa. Déjela en blanco para la tarifa general del vendedor.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la categoría de producto de la tarifa. Déjela en blanco para la tarifa general del vendedor."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - Control Item Category Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - Control 553464652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the salesperson of the rate.</source>
+          <target state="translated">Especifica el vendedor de la tarifa.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el vendedor de la tarifa."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - Control Salesperson Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the rate applies.</source>
+          <target state="translated">Especifica la fecha desde la que se aplica la tarifa.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la fecha desde la que se aplica la tarifa."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - Action 1772648229 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imports rates from an Excel file with the columns salesperson, item category, % and starting date.</source>
+          <target state="translated">Importa tarifas desde un Excel con las columnas vendedor, categoría de producto, % y fecha de inicio.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importa tarifas desde un Excel con las columnas vendedor, categoría de producto, % y fecha de inicio."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - Action &amp;Import - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3261804460 - Action 1772648229 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import from Excel</source>
+          <target state="translated">Importar desde Excel</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importar desde Excel"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page List Commission Rate_LDR - Action &amp;Import - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Settlements</source>
+          <target state="translated">Liquidaciones de comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidaciones de comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - NamedType 1711960538" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The automatic settlement is already scheduled.</source>
+          <target state="translated">La liquidación automática ya está programada.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="La liquidación automática ya está programada."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - NamedType AlreadyScheduledMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - NamedType 3967458668" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The automatic settlement has been scheduled.</source>
+          <target state="translated">Liquidación automática programada.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidación automática programada."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - NamedType ScheduledMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the settlement.</source>
+          <target state="translated">Especifica el número de la liquidación.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el número de la liquidación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Control 4196669088 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many commission entries the settlement includes.</source>
+          <target state="translated">Especifica cuántos movimientos de comisión incluye la liquidación.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuántos movimientos de comisión incluye la liquidación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Control No. of Entries - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Control 1351594800 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number series used.</source>
+          <target state="translated">Especifica la serie de números usada.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la serie de números usada."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Control No. Series - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Control 3823770551 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the purchase invoice created for the vendor of the salesperson.</source>
+          <target state="translated">Especifica la factura de compra creada al proveedor del vendedor.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la factura de compra creada al proveedor del vendedor."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Control Purchase Invoice No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Control 553464652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the salesperson settled.</source>
+          <target state="translated">Especifica el vendedor liquidado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el vendedor liquidado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Control Salesperson Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Control 317985459 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date of the settlement.</source>
+          <target state="translated">Especifica la fecha de la liquidación.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la fecha de la liquidación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Control Settlement Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Control 1028436379 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sum of the commissions of the settlement.</source>
+          <target state="translated">Especifica la suma de las comisiones de la liquidación.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la suma de las comisiones de la liquidación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Control Total Amount (LCY) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Control 2333747950 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last posting date of the entries included.</source>
+          <target state="translated">Especifica la última fecha de registro de los movimientos incluidos.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la última fecha de registro de los movimientos incluidos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Control Up To Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 529776073 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Undoes the settlement: the entries are pending again and the purchase invoice is deleted if it is not posted.</source>
+          <target state="translated">Deshace la liquidación: los movimientos vuelven a quedar pendientes y se borra la factura de compra si no está registrada.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Deshace la liquidación: los movimientos vuelven a quedar pendientes y se borra la factura de compra si no está registrada."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action Deshacer - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 529776073 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Undo Settlement</source>
+          <target state="translated">Deshacer liquidación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Deshacer liquidación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action Deshacer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 3440541435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prints the settlement.</source>
+          <target state="translated">Imprime la liquidación.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Imprime la liquidación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action Imprimir - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 3440541435 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Print</source>
+          <target state="translated">Imprimir</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Imprimir"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action Imprimir - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 4127921286 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows the commission entries of the settlement.</source>
+          <target state="translated">Muestra los movimientos de comisión de la liquidación.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Muestra los movimientos de comisión de la liquidación."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action Movimientos - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 4127921286 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entries</source>
+          <target state="translated">Movimientos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Movimientos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action Movimientos - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 4228775243 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creates the job queue entry that settles the commissions on the first day of every month.</source>
+          <target state="translated">Crea la entrada de la cola de proyectos que liquida las comisiones el día 1 de cada mes.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Crea la entrada de la cola de proyectos que liquida las comisiones el día 1 de cada mes."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action ProgramarLiquidacion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 4228775243 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Schedule Automatic Settlement</source>
+          <target state="translated">Programar liquidación automática</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Programar liquidación automática"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action ProgramarLiquidacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 347356809 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settles the pending commissions up to a date.</source>
+          <target state="translated">Liquida las comisiones pendientes hasta una fecha.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquida las comisiones pendientes hasta una fecha."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action Settle - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2458038401 - Action 347356809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settle Commissions</source>
+          <target state="translated">Liquidar comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidar comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ListCommissionSettlement_LDR - Action Settle - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2725561661 - Field 1090796852 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4145206282">
+          <source>Commission Account</source>
+          <target state="translated">Cuenta comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cuenta comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales&amp;ReceivablesSetup_LDR - Field Cuenta comisiones_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2725561661 - Field 2736071636 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4145206282">
+          <source>Commission Settlement Nos.</source>
+          <target state="translated">Nº serie liquidaciones comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº serie liquidaciones comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales&amp;ReceivablesSetup_LDR - Field N serie liquidacion comisiones_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 973292478 - EnumValue 108480551 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Credit Memo</source>
+          <target state="translated">Abono</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abono"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DocumentType_LDR - EnumValue Abono - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 973292478 - EnumValue 2257076082 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice</source>
+          <target state="translated">Factura</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Factura"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum DocumentType_LDR - EnumValue Factura - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2800587211 - EnumValue 2118376822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Warning</source>
+          <target state="translated">Aviso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Aviso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Status_LDR - EnumValue Aviso - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2800587211 - EnumValue 2432988363 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Success</source>
+          <target state="translated">Correcto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Correcto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Status_LDR - EnumValue Correcto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2800587211 - EnumValue 2248886284 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Error</source>
+          <target state="translated">Error</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Error"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Status_LDR - EnumValue Error - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Entry</source>
+          <target state="translated">Movimiento de comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Movimiento de comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 2341042250 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Base Amount (LCY)</source>
+          <target state="translated">Importe base (DL)</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importe base (DL)"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Base Amount (LCY) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 399775988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission %</source>
+          <target state="translated">% comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="% comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Commission % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 3413220098 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Amount (LCY)</source>
+          <target state="translated">Importe comisión (DL)</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importe comisión (DL)"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Commission Amount (LCY) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 4190130733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target state="translated">Nº cliente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº cliente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Customer No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 2480638018 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Line No.</source>
+          <target state="translated">Nº línea documento</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº línea documento"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Document Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 486908828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <target state="translated">Nº documento</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº documento"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 2363328873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <target state="translated">Tipo documento</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Tipo documento"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Document Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="translated">Nº mov.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº mov."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target state="translated">Nº producto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº producto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 3804445884 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settled</source>
+          <target state="translated">Liquidado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Liquidated - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 3330481650 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settlement No.</source>
+          <target state="translated">Nº liquidación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº liquidación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Liquidation No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 3710982960 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <target state="translated">Fecha registro</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Fecha registro"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Posting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 553464652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson Code</source>
+          <target state="translated">Cód. vendedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cód. vendedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field Salesperson Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 170322632 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source>
+          <target state="translated">Id. usuario</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. usuario"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Entry_LDR - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Process Log</source>
+          <target state="translated">Registro del proceso de comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Registro del proceso de comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 4022852301 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Date-Time</source>
+          <target state="translated">Fecha-hora fin</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Fecha-hora fin"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field End Date-Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="translated">Nº mov.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº mov."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 3080618677 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Message</source>
+          <target state="translated">Mensaje</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Mensaje"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field Message - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 2565378072 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run ID</source>
+          <target state="translated">Id. ejecución</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. ejecución"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field Run ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 553464652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson Code</source>
+          <target state="translated">Cód. vendedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cód. vendedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field Salesperson Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 127113374 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settlement No.</source>
+          <target state="translated">Nº liquidación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº liquidación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field Settlement No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 2484838920 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Date-Time</source>
+          <target state="translated">Fecha-hora inicio</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Fecha-hora inicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field Start Date-Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target state="translated">Estado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Estado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3844393665 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source>
+          <target state="translated">Id. usuario</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. usuario"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Process Log_LDR - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2454434334 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Rate</source>
+          <target state="translated">Tarifa de comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Tarifa de comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Rate_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2454434334 - Field 399775988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission %</source>
+          <target state="translated">% comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="% comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Rate_LDR - Field Commission % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2454434334 - Field 1037119892 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item Category Code</source>
+          <target state="translated">Cód. categoría producto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cód. categoría producto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Rate_LDR - Field Item Category Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2454434334 - Field 553464652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson Code</source>
+          <target state="translated">Cód. vendedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cód. vendedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Rate_LDR - Field Salesperson Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2454434334 - Field 460889064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <target state="translated">Fecha inicio</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Fecha inicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Rate_LDR - Field Starting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Settlement</source>
+          <target state="translated">Liquidación de comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidación de comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Field 4200184881 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No.</source>
+          <target state="translated">Nº</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Field 4196669088 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Entries</source>
+          <target state="translated">Nº movimientos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº movimientos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Field No. of Entries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Field 1351594800 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Series</source>
+          <target state="translated">Nº serie</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº serie"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Field No. Series - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Field 3823770551 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Invoice No.</source>
+          <target state="translated">Nº factura compra</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº factura compra"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Field Purchase Invoice No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Field 553464652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson Code</source>
+          <target state="translated">Cód. vendedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cód. vendedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Field Salesperson Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Field 317985459 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settlement Date</source>
+          <target state="translated">Fecha liquidación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Fecha liquidación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Field Settlement Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Field 1028436379 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Amount (LCY)</source>
+          <target state="translated">Importe total (DL)</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importe total (DL)"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Field Total Amount (LCY) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2231954615 - Field 2333747950 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Up To Date</source>
+          <target state="translated">Fecha hasta</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Fecha hasta"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Commission Settlement_LDR - Field Up To Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2190892076 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Error</source>
+          <target state="translated">Error de importación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Error de importación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ImportError_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2190892076 - Field 3369789712 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reason</source>
+          <target state="translated">Motivo</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Motivo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ImportError_LDR - Field Reason - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2190892076 - Field 2782707039 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Row No.</source>
+          <target state="translated">Nº fila</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº fila"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ImportError_LDR - Field Row No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1215111616 - NamedType 1676189551" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase invoice %1 is already posted.</source>
+          <target state="translated">La factura de compra %1 ya está registrada.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="La factura de compra %1 ya está registrada." %1 = purchase invoice no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit SettleCommissions_LDR - NamedType InvoicePostedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1215111616 - NamedType 2222785754" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to undo settlement %1?</source>
+          <target state="translated">¿Desea deshacer la liquidación %1?</target>
+          <note from="Developer" annotates="general" priority="2">ESP="¿Desea deshacer la liquidación %1?" %1 = settlement no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit SettleCommissions_LDR - NamedType UndoQst</note>
+        </trans-unit>
+        <trans-unit id="Page 691272773 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Errors</source>
+          <target state="translated">Errores de importación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Errores de importación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Import Errors_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 691272773 - Control 3166073658 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies why the row was not imported.</source>
+          <target state="translated">Especifica por qué no se importó la fila.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica por qué no se importó la fila."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Import Errors_LDR - Control Motivo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691272773 - Control 2782707039 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the row of the Excel file with the error.</source>
+          <target state="translated">Especifica la fila del Excel con el error.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la fila del Excel con el error."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Import Errors_LDR - Control Row No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 2231954615 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Settlement</source>
+          <target state="translated">Liquidación de comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidación de comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Commission Settlement_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settle Commissions</source>
+          <target state="translated">Liquidar comisiones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidar comisiones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - NamedType 2779639592" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settling salesperson #1##########</source>
+          <target state="translated">Liquidando vendedor #1##########</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidando vendedor #1##########" #1 = salesperson code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - NamedType ProgressMsg</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - NamedType 1000503204" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settlements created: %1\Total amount: %2\Warnings: %3</source>
+          <target state="translated">Liquidaciones creadas: %1\Importe total: %2\Avisos: %3</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Liquidaciones creadas: %1\Importe total: %2\Avisos: %3" %1 = number of settlements, %2 = total amount, %3 = number of warnings</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - NamedType ResultMsg</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - NamedType 1316731485" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specify the up-to date.</source>
+          <target state="translated">Debe indicar la fecha hasta.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Debe indicar la fecha hasta."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - NamedType UpToDateMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <target state="translated">Opciones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Opciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - Control 326811574 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether a purchase invoice is created for the vendor of each salesperson.</source>
+          <target state="translated">Especifica si se crea una factura de compra al proveedor de cada vendedor.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si se crea una factura de compra al proveedor de cada vendedor."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - Control Crear factura de compra - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - Control 326811574 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Purchase Invoice</source>
+          <target state="translated">Crear factura de compra</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Crear factura de compra"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - Control Crear factura de compra - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - Control 3653428106 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last posting date of the entries to settle.</source>
+          <target state="translated">Especifica la última fecha de registro de los movimientos que se liquidan.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la última fecha de registro de los movimientos que se liquidan."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - Control Fecha hasta - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3802992784 - Control 3653428106 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Up To Date</source>
+          <target state="translated">Fecha hasta</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Fecha hasta"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Settle Commissions_LDR - Control Fecha hasta - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="XmlPort 2696831835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commission Payroll Export</source>
+          <target state="translated">Exportación de comisiones para nóminas</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exportación de comisiones para nóminas"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">XmlPort Commission Payroll Export_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 253534278 - Action 1253131869 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1258343441">
+          <source>Shows the commission rates of the salesperson.</source>
+          <target state="translated">Muestra las tarifas de comisión del vendedor.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Muestra las tarifas de comisión del vendedor."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension CardSalesperson/Purchaser_LDR - Action AbrirCommissionRates_LDR - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 253534278 - Action 1253131869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1258343441">
+          <source>Commission Rates</source>
+          <target state="translated">Tarifas de comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Tarifas de comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension CardSalesperson/Purchaser_LDR - Action AbrirCommissionRates_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 253534278 - Control 2992544485 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1258343441">
+          <source>Specifies the commission not settled yet. Click it to see the entries.</source>
+          <target state="translated">Especifica la comisión aún sin liquidar. Pulse para ver los movimientos.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la comisión aún sin liquidar. Pulse para ver los movimientos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension CardSalesperson/Purchaser_LDR - Control Comision pendiente (DL)_LDR - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 253534278 - Control 1461443955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1258343441">
+          <source>Specifies the vendor to which the purchase invoice of the commissions is made.</source>
+          <target state="translated">Especifica el proveedor al que se hace la factura de compra de las comisiones.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el proveedor al que se hace la factura de compra de las comisiones."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension CardSalesperson/Purchaser_LDR - Control N Proveedor_LDR - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4254214341 - Action 2809226325 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2901867346">
+          <source>Exportar XML</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer List_LDR - Action ExportarXML_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4254214341 - Action 3189417038 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2901867346">
+          <source>Importar XML</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer List_LDR - Action ImportarXML_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3159815680 - Control 1190459454 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Specifies that sales of this item do not generate commission.</source>
+          <target state="translated">Especifica que las ventas de este producto no generan comisión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica que las ventas de este producto no generan comisión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ItemCard_LDR - Control Excluir Comision_LDR - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2725561661 - Control 1090796852 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4145206282">
+          <source>Specifies the G/L account used in the purchase invoices of the commissions.</source>
+          <target state="translated">Especifica la cuenta contable de las facturas de compra de comisiones.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la cuenta contable de las facturas de compra de comisiones."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales&amp;ReceivablesSetup_LDR - Control Cuenta comisiones_LDR - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2725561661 - Control 2736071636 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4145206282">
+          <source>Specifies the number series of the commission settlements.</source>
+          <target state="translated">Especifica la serie de números de las liquidaciones de comisiones.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la serie de números de las liquidaciones de comisiones."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales&amp;ReceivablesSetup_LDR - Control N serie liquidacion comisiones_LDR - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3781446735 - Action 2809226325 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4270809572">
+          <source>Exportar XML</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ship-to Address List_LDR - Action ExportarXML_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3781446735 - Action 3189417038 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4270809572">
+          <source>Importar XML</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ship-to Address List_LDR - Action ImportarXML_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 798396108 - Field 1190459454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3276313895">
+          <source>Exclude from Commission</source>
+          <target state="translated">Excluir de comisión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Excluir de comisión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Item_LDR - Field Excluir Comision_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 148138762 - Field 2992544485 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3399585325">
+          <source>Pending Commission (LCY)</source>
+          <target state="translated">Comisión pendiente (DL)</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Comisión pendiente (DL)"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Salesperson/Purchaser_LDR - Field Comision pendiente (DL)_LDR - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 148138762 - Field 1461443955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3399585325">
+          <source>Vendor No.</source>
+          <target state="translated">Nº proveedor</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº proveedor"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Salesperson/Purchaser_LDR - Field N Proveedor_LDR - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

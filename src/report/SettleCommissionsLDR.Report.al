@@ -2,7 +2,7 @@ report 52000 "Settle Commissions_LDR"
 {
     ProcessingOnly = true;
     UsageCategory = Tasks;
-    Caption = 'Settle Commissions';
+    Caption = 'Settle Commissions', Comment = 'ESP="Liquidar comisiones"';
     ApplicationArea = All;
 
     dataset
@@ -43,16 +43,18 @@ report 52000 "Settle Commissions_LDR"
             {
                 group(Options)
                 {
-                    Caption = 'Opciones';
+                    Caption = 'Options', Comment = 'ESP="Opciones"';
                     field("Fecha hasta"; "Fecha hasta")
                     {
-                        Caption = 'Fecha hasta';
+                        Caption = 'Up To Date', Comment = 'ESP="Fecha hasta"';
+                        ToolTip = 'Specifies the last posting date of the entries to settle.', Comment = 'ESP="Especifica la última fecha de registro de los movimientos que se liquidan."';
                         ApplicationArea = All;
                         ShowMandatory = true;
                     }
                     field("Crear factura de compra"; "Crear factura de compra")
                     {
-                        Caption = 'Crear factura de compra';
+                        Caption = 'Create Purchase Invoice', Comment = 'ESP="Crear factura de compra"';
+                        ToolTip = 'Specifies whether a purchase invoice is created for the vendor of each salesperson.', Comment = 'ESP="Especifica si se crea una factura de compra al proveedor de cada vendedor."';
                         ApplicationArea = All;
                     }
                 }
@@ -69,16 +71,16 @@ report 52000 "Settle Commissions_LDR"
     trigger OnPreReport()
     begin
         if "Fecha hasta" = 0D then
-            Error('Debe indicar la fecha hasta.');
+            Error(UpToDateMissingErr);
         if GuiAllowed then
-            Window.Open('Liquidando vendedor #1##########');
+            Window.Open(ProgressMsg);
     end;
 
     trigger OnPostReport()
     begin
         if GuiAllowed then begin
             Window.Close();
-            Message('Liquidaciones creadas: %1\Importe total: %2\Avisos: %3', SettlementCount, TotalAmount, Warnings);
+            Message(ResultMsg, SettlementCount, TotalAmount, Warnings);
         end;
     end;
 
@@ -103,4 +105,7 @@ report 52000 "Settle Commissions_LDR"
         SettlementCount: Integer;
         TotalAmount: Decimal;
         Warnings: Integer;
+        UpToDateMissingErr: Label 'Specify the up-to date.', Comment = 'ESP="Debe indicar la fecha hasta."';
+        ProgressMsg: Label 'Settling salesperson #1##########', Comment = 'ESP="Liquidando vendedor #1##########" #1 = salesperson code';
+        ResultMsg: Label 'Settlements created: %1\Total amount: %2\Warnings: %3', Comment = 'ESP="Liquidaciones creadas: %1\Importe total: %2\Avisos: %3" %1 = number of settlements, %2 = total amount, %3 = number of warnings';
 }

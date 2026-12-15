@@ -6,10 +6,10 @@ enum 52000 "DocumentType_LDR"
 
     value(0; "Factura")
     {
-        Caption = 'Factura';
+        Caption = 'Invoice', Comment = 'ESP="Factura"';
     }
     value(1; "Abono")
     {
-        Caption = 'Factura';
+        Caption = 'Credit Memo', Comment = 'ESP="Abono"';
     }
 }

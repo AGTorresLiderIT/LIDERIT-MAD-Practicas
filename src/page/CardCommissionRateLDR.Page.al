@@ -3,7 +3,7 @@ namespace LIDERITMADPracticas.LIDERITMADPracticas;
 page 52004 "Card Commission Rate_LDR"
 {
     ApplicationArea = All;
-    Caption = 'Card Commission Rate_LDR';
+    Caption = 'Commission Rate Card', Comment = 'ESP="Ficha tarifa de comisión"';
     PageType = Card;
     SourceTable = "Commission Rate_LDR";
 
@@ -13,23 +13,23 @@ page 52004 "Card Commission Rate_LDR"
         {
             group(General)
             {
-                Caption = 'General';
+                Caption = 'General', Comment = 'ESP="General"';
 
                 field("Salesperson Code"; Rec."Salesperson Code")
                 {
-                    ToolTip = 'Specifies the value of the Salesperson Code field.', Comment = '%';
+                    ToolTip = 'Specifies the salesperson of the rate.', Comment = 'ESP="Especifica el vendedor de la tarifa."';
                 }
                 field("Item Category Code"; Rec."Item Category Code")
                 {
-                    ToolTip = 'Specifies the value of the Item Category Code field.', Comment = '%';
+                    ToolTip = 'Specifies the item category of the rate. Leave it blank for the general rate of the salesperson.', Comment = 'ESP="Especifica la categoría de producto de la tarifa. Déjela en blanco para la tarifa general del vendedor."';
                 }
                 field("Commission %"; Rec."Commission %")
                 {
-                    ToolTip = 'Specifies the value of the Commission % field.', Comment = '%';
+                    ToolTip = 'Specifies the commission percentage.', Comment = 'ESP="Especifica el porcentaje de comisión."';
                 }
                 field("Starting Date"; Rec."Starting Date")
                 {
-                    ToolTip = 'Specifies the value of the Starting Date field.', Comment = '%';
+                    ToolTip = 'Specifies the date from which the rate applies.', Comment = 'ESP="Especifica la fecha desde la que se aplica la tarifa."';
                 }
             }
         }

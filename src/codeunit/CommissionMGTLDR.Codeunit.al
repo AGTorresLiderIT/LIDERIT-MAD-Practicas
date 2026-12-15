@@ -95,7 +95,6 @@ codeunit 52000 "Commission MGT_LDR"
 
     procedure CreateCrMemoCommission(SalesCrMemoHeader: Record "Sales Cr.Memo Header"; SalesCrMemoLine: Record "Sales Cr.Memo Line")
     var
-        Salesperson: Record "Salesperson/Purchaser";
         Item: Record Item;
         CommissionEntry: Record "Commission Entry_LDR";
         GLSetup: Record "General Ledger Setup";
@@ -131,8 +130,8 @@ codeunit 52000 "Commission MGT_LDR"
         CommissionEntry."Customer No." := SalesCrMemoHeader."Sell-to Customer No.";
         CommissionEntry."Item No." := SalesCrMemoLine."No.";
         CommissionEntry."Base Amount (LCY)" := BaseAmountLCY;
-        CommissionEntry."Commission %" := Salesperson."Commission %";
-        CommissionEntry."Commission Amount (LCY)" := Round(BaseAmountLCY * Salesperson."Commission %" / 100, GLSetup."Amount Rounding Precision");
+        CommissionEntry."Commission %" := Pct;
+        CommissionEntry."Commission Amount (LCY)" := Round(BaseAmountLCY * Pct / 100, GLSetup."Amount Rounding Precision");
         CommissionEntry."User ID" := CopyStr(UserId(), 1, 50);
 
         CommissionEntry.Insert();
@@ -144,16 +143,21 @@ codeunit 52000 "Commission MGT_LDR"
         CommissionRate: Record "Commission Rate_LDR";
         SalesPerson: Record "Salesperson/Purchaser";
     begin
-        if CommissionRate.Get(SalespersonCode, ItemCategoryCode) then
-            if (CommissionRate."Starting Date" = 0D) or (CommissionRate."Starting Date" <= PostingDate) then
-                exit(CommissionRate."Commission %");
+        // 1º tarifa del vendedor para esa categoría, la más reciente que ya haya empezado
+        CommissionRate.SetRange("Salesperson Code", SalespersonCode);
+        CommissionRate.SetRange("Item Category Code", ItemCategoryCode);
+        CommissionRate.SetRange("Starting Date", 0D, PostingDate);
+        if CommissionRate.FindLast() then
+            exit(CommissionRate."Commission %");
 
-        if CommissionRate.Get(SalespersonCode, '') then
-            if (CommissionRate."Starting Date" = 0D) or (CommissionRate."Starting Date" <= PostingDate) then
-                exit(CommissionRate."Commission %");
+        // 2º tarifa general del vendedor (categoría en blanco)
+        CommissionRate.SetRange("Item Category Code", '');
+        if CommissionRate.FindLast() then
+            exit(CommissionRate."Commission %");
 
-        Salesperson.Get(SalespersonCode);
-        exit(Salesperson."Commission %");
-
+        // 3º el % de la ficha del vendedor
+        if SalesPerson.Get(SalespersonCode) then
+            exit(SalesPerson."Commission %");
+        exit(0);
     end;
 }

@@ -3,13 +3,12 @@ namespace LIDERITMADPracticas.LIDERITMADPracticas;
 page 52005 "List Commission Process Log"
 {
     ApplicationArea = All;
-    Caption = 'Commission Process Log';
+    Caption = 'Commission Process Log', Comment = 'ESP="Registro del proceso de comisiones"';
     PageType = List;
     SourceTable = "Commission Process Log_LDR";
     UsageCategory = Lists;
     Editable = false;
     SourceTableView = sorting("Entry No.") order(descending);
-
 
     layout
     {
@@ -19,39 +18,39 @@ page 52005 "List Commission Process Log"
             {
                 field("Entry No."; Rec."Entry No.")
                 {
-                    ToolTip = 'Specifies the value of the Entry No. field.', Comment = '%';
+                    ToolTip = 'Specifies the number of the log line.', Comment = 'ESP="Especifica el número de la línea del registro."';
                 }
                 field("Run ID"; Rec."Run ID")
                 {
-                    ToolTip = 'Specifies the value of the Run ID field.', Comment = '%';
+                    ToolTip = 'Specifies the run of the job queue. All the lines of the same run have the same ID.', Comment = 'ESP="Especifica la ejecución de la cola. Todas las líneas de una misma ejecución tienen el mismo id."';
                 }
                 field("Start Date-Time"; Rec."Start Date-Time")
                 {
-                    ToolTip = 'Specifies the value of the Start Date-Time field.', Comment = '%';
+                    ToolTip = 'Specifies when the processing of the salesperson started.', Comment = 'ESP="Especifica cuándo empezó el proceso del vendedor."';
                 }
                 field("End Date-Time"; Rec."End Date-Time")
                 {
-                    ToolTip = 'Specifies the value of the End Date-Time field.', Comment = '%';
+                    ToolTip = 'Specifies when the processing of the salesperson ended.', Comment = 'ESP="Especifica cuándo terminó el proceso del vendedor."';
                 }
                 field("Salesperson Code"; Rec."Salesperson Code")
                 {
-                    ToolTip = 'Specifies the value of the Salesperson Code field.', Comment = '%';
+                    ToolTip = 'Specifies the salesperson processed.', Comment = 'ESP="Especifica el vendedor procesado."';
                 }
                 field(Status; Rec.Status)
                 {
-                    ToolTip = 'Specifies the value of the Status field.', Comment = '%';
+                    ToolTip = 'Specifies whether the settlement was correct, has a warning or failed.', Comment = 'ESP="Especifica si la liquidación fue correcta, tiene un aviso o falló."';
                 }
                 field("Settlement No."; Rec."Settlement No.")
                 {
-                    ToolTip = 'Specifies the value of the Settlement No. field.', Comment = '%';
+                    ToolTip = 'Specifies the settlement created.', Comment = 'ESP="Especifica la liquidación creada."';
                 }
                 field("Message"; Rec.Message)
                 {
-                    ToolTip = 'Specifies the value of the Message field.', Comment = '%';
+                    ToolTip = 'Specifies the warning or error text.', Comment = 'ESP="Especifica el texto del aviso o del error."';
                 }
                 field("User ID"; Rec."User ID")
                 {
-                    ToolTip = 'Specifies the value of the User ID field.', Comment = '%';
+                    ToolTip = 'Specifies the user who ran the process.', Comment = 'ESP="Especifica el usuario que ejecutó el proceso."';
                 }
             }
         }
@@ -64,7 +63,9 @@ page 52005 "List Commission Process Log"
             action(AbrirLiquidaciones)
             {
                 ApplicationArea = All;
-                Caption = 'Abrir Liquidaciones', comment = 'NLB="YourLanguageCaption"';
+                Caption = 'Open Settlement', Comment = 'ESP="Abrir liquidación"';
+                ToolTip = 'Opens the settlement of the selected line.', Comment = 'ESP="Abre la liquidación de la línea seleccionada."';
+                Image = Document;
                 Promoted = true;
                 PromotedCategory = Process;
                 PromotedIsBig = true;
@@ -78,7 +79,6 @@ page 52005 "List Commission Process Log"
 
                     PageCmsnSettlement.SetTableView(CommissionSettlement);
                     PageCmsnSettlement.Run();
-
                 end;
             }
         }
