@@ -6,7 +6,7 @@ using System.IO;
 page 52003 "List Commission Rate_LDR"
 {
     ApplicationArea = All;
-    Caption = 'Commission Rates';
+    Caption = 'Commission Rates', Comment = 'ESP="Tarifas de comisión"';
     PageType = List;
     SourceTable = "Commission Rate_LDR";
     UsageCategory = Lists;
@@ -19,19 +19,19 @@ page 52003 "List Commission Rate_LDR"
             {
                 field("Salesperson Code"; Rec."Salesperson Code")
                 {
-                    ToolTip = 'Specifies the value of the Salesperson Code field.', Comment = '%';
+                    ToolTip = 'Specifies the salesperson of the rate.', Comment = 'ESP="Especifica el vendedor de la tarifa."';
                 }
                 field("Item Category Code"; Rec."Item Category Code")
                 {
-                    ToolTip = 'Specifies the value of the Item Category Code field.', Comment = '%';
+                    ToolTip = 'Specifies the item category of the rate. Leave it blank for the general rate of the salesperson.', Comment = 'ESP="Especifica la categoría de producto de la tarifa. Déjela en blanco para la tarifa general del vendedor."';
                 }
                 field("Commission %"; Rec."Commission %")
                 {
-                    ToolTip = 'Specifies the value of the Commission % field.', Comment = '%';
+                    ToolTip = 'Specifies the commission percentage.', Comment = 'ESP="Especifica el porcentaje de comisión."';
                 }
                 field("Starting Date"; Rec."Starting Date")
                 {
-                    ToolTip = 'Specifies the value of the Starting Date field.', Comment = '%';
+                    ToolTip = 'Specifies the date from which the rate applies.', Comment = 'ESP="Especifica la fecha desde la que se aplica la tarifa."';
                 }
             }
         }
@@ -43,8 +43,10 @@ page 52003 "List Commission Rate_LDR"
         {
             action("&Import")
             {
-                Caption = 'Importar desde Excel';
+                Caption = 'Import from Excel', Comment = 'ESP="Importar desde Excel"';
+                ToolTip = 'Imports rates from an Excel file with the columns salesperson, item category, % and starting date.', Comment = 'ESP="Importa tarifas desde un Excel con las columnas vendedor, categoría de producto, % y fecha de inicio."';
                 ApplicationArea = All;
+                Image = ImportExcel;
 
                 trigger OnAction()
                 begin
@@ -59,8 +61,14 @@ page 52003 "List Commission Rate_LDR"
     var
         SheetName: Text[100];
         TempExcelBuffer: Record "Excel Buffer" temporary;
-        UploadExcelMsg: Label 'Porfavor, elija una archivo excel';
-        NoFileFoundMsg: Label 'No es encontró ningún archivo excel';
+        UploadExcelMsg: Label 'Choose the Excel file', Comment = 'ESP="Elija el archivo Excel"';
+        NoFileFoundMsg: Label 'No Excel file was found.', Comment = 'ESP="No se ha encontrado ningún archivo Excel."';
+        SalespersonNotFoundTxt: Label 'The salesperson does not exist.', Comment = 'ESP="El vendedor no existe."';
+        CategoryNotFoundTxt: Label 'The item category does not exist.', Comment = 'ESP="La categoría no existe."';
+        PctNotNumberTxt: Label 'The % is not a number.', Comment = 'ESP="El % no es numérico."';
+        PctOutOfRangeTxt: Label 'The % is not between 0 and 100.', Comment = 'ESP="El % no está entre 0 y 100."';
+        DateNotValidTxt: Label 'The date is not valid.', Comment = 'ESP="La fecha no es válida."';
+        ImportResultMsg: Label 'Imported: %1\Modified: %2\With errors: %3', Comment = 'ESP="Importadas: %1\Modificadas: %2\Con error: %3" %1 = rows inserted, %2 = rows modified, %3 = rows with errors';
 
     local procedure ReadExcelSheet()
     var
@@ -111,19 +119,19 @@ page 52003 "List Commission Rate_LDR"
 
             Motivo := '';
             if not Vendedor.Get(CodVendedor) then
-                Motivo := 'El vendedor no existe'
+                Motivo := SalespersonNotFoundTxt
             else
                 if (CodCategoria <> '') and not Categoria.Get(CodCategoria) then
-                    Motivo := 'La categoría no existe'
+                    Motivo := CategoryNotFoundTxt
                 else
                     if (CommissionText = '') or not Evaluate(Porcentaje, CommissionText) then
-                        Motivo := 'El % no es numérico'
+                        Motivo := PctNotNumberTxt
                     else
                         if (Porcentaje < 0) or (Porcentaje > 100) then
-                            Motivo := 'El % no está entre 0 y 100'
+                            Motivo := PctOutOfRangeTxt
                         else
                             if (StartingDateText <> '') and not Evaluate(Fecha, StartingDateText) then
-                                Motivo := 'La fecha no es válida';
+                                Motivo := DateNotValidTxt;
 
             if Motivo <> '' then begin
                 TempErrores.Init();
@@ -147,7 +155,7 @@ page 52003 "List Commission Rate_LDR"
                 end;
         end;
 
-        Message('Importadas: %1\Modificadas: %2\Con error: %3', NumImportadas, NumModificadas, NumErrores);
+        Message(ImportResultMsg, NumImportadas, NumModificadas, NumErrores);
 
         if NumErrores > 0 then
             Page.Run(Page::"Import Errors_LDR", TempErrores);

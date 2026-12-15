@@ -125,12 +125,12 @@ codeunit 52001 "SettleCommissions_LDR"
                 // No está sin registrar: ¿está registrada o la borraron a mano?
                 PurchInvHeader.SetRange("Pre-Assigned No.", Settlement."Purchase Invoice No.");
                 if not PurchInvHeader.IsEmpty() then
-                    Error('La factura de compra %1 ya está registrada', Settlement."Purchase Invoice No.");
+                    Error(InvoicePostedErr, Settlement."Purchase Invoice No.");
                 // Si llega aquí, la borraron a mano: se puede deshacer
             end;
         end;
 
-        if not Confirm('Desea deshacer la liquidación %1?', false, Settlement."No.") then
+        if not Confirm(UndoQst, false, Settlement."No.") then
             exit;
 
         if FacturaEncontrada then
@@ -150,5 +150,7 @@ codeunit 52001 "SettleCommissions_LDR"
         Avisos2: Integer;
         SettlementNo2: Code[20];
         LiquidacionRealizada2: Boolean;
+        InvoicePostedErr: Label 'Purchase invoice %1 is already posted.', Comment = 'ESP="La factura de compra %1 ya está registrada." %1 = purchase invoice no.';
+        UndoQst: Label 'Do you want to undo settlement %1?', Comment = 'ESP="¿Desea deshacer la liquidación %1?" %1 = settlement no.';
 
 }

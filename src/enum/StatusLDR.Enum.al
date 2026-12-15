@@ -6,14 +6,14 @@ enum 52001 "Status_LDR"
 
     value(0; "Correcto")
     {
-        Caption = 'Correcto ';
+        Caption = 'Success', Comment = 'ESP="Correcto"';
     }
     value(1; "Aviso")
     {
-        Caption = 'Aviso ';
+        Caption = 'Warning', Comment = 'ESP="Aviso"';
     }
     value(2; Error)
     {
-        Caption = 'Error';
+        Caption = 'Error', Comment = 'ESP="Error"';
     }
 }

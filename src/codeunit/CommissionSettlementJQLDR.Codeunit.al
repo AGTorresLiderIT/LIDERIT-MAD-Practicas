@@ -41,23 +41,23 @@ codeunit 52004 "Commission Settlement JQ_LDR"
         Separador := StrPos(Parametros, ';');
 
         if Separador = 0 then begin
-            Error('Falta el parametro DIAS');
+            Error(DaysMissingErr);
         end else begin
             Factura := CopyStr(Parametros, 1, Separador - 1);
             DiasTexto := CopyStr(Parametros, Separador + 1);
 
             if CopyStr(DiasTexto, 1, 5) <> 'DIAS=' then
-                Error('Formato incorrecto. Usa FACTURA=SI;DIAS=0.');
+                Error(WrongFormatErr);
 
             if not Evaluate(Dias, CopyStr(DiasTexto, 6)) then
-                Error('DIAS debe ser un numero.');
+                Error(DaysNotNumberErr);
 
             if Dias < 0 then
-                Error('DIAS no puede ser negativo.');
+                Error(DaysNegativeErr);
         end;
 
         if (Factura <> 'FACTURA=SI') and (Factura <> 'FACTURA=NO') then
-            Error('FACTURA debe ser SI o NO.');
+            Error(InvoiceValueErr);
 
 
         //Ultimo dia del anterior mes
@@ -65,11 +65,11 @@ codeunit 52004 "Commission Settlement JQ_LDR"
 
         SalesSetup.Get();
         if SalesSetup."N serie liquidacion comisiones_LDR" = '' then
-            Error('Falta la serie de liquidaciones en la configuración de ventas.');
+            Error(NoSeriesMissingErr);
         if (Factura = 'FACTURA=SI') and (SalesSetup."Cuenta comisiones_LDR" = '') then
-            Error('Falta la cuenta de comisiones en la configuración de ventas.');
+            Error(AccountMissingErr);
 
-        MensajeAviso := 'AVISO: El vendedor no tiene proveedor o no tiene importe total';
+        MensajeAviso := NoInvoiceWarningMsg;
         RunId := CreateGuid();
 
         // NUEVO (punto 6): si no hay nada pendiente, se deja constancia y se termina
@@ -82,7 +82,7 @@ codeunit 52004 "Commission Settlement JQ_LDR"
             Log."Start Date-Time" := CurrentDateTime();
             Log."End Date-Time" := CurrentDateTime();
             Log.Status := Log.Status::Aviso;
-            Log.Message := 'Sin comisiones pendientes';
+            Log.Message := NoPendingCommissionsMsg;
             Log."User ID" := CopyStr(UserId(), 1, 50);
             Log.Insert();
             exit;
@@ -125,4 +125,15 @@ codeunit 52004 "Commission Settlement JQ_LDR"
 
 
     end;
+
+    var
+        DaysMissingErr: Label 'The DIAS parameter is missing. Use FACTURA=SI;DIAS=0.', Comment = 'ESP="Falta el parámetro DIAS. Use FACTURA=SI;DIAS=0."';
+        WrongFormatErr: Label 'Wrong format. Use FACTURA=SI;DIAS=0.', Comment = 'ESP="Formato incorrecto. Use FACTURA=SI;DIAS=0."';
+        DaysNotNumberErr: Label 'DIAS must be a number.', Comment = 'ESP="DIAS debe ser un número."';
+        DaysNegativeErr: Label 'DIAS cannot be negative.', Comment = 'ESP="DIAS no puede ser negativo."';
+        InvoiceValueErr: Label 'FACTURA must be SI or NO.', Comment = 'ESP="FACTURA debe ser SI o NO."';
+        NoSeriesMissingErr: Label 'The commission settlement number series is missing in the sales setup.', Comment = 'ESP="Falta la serie de liquidaciones en la configuración de ventas."';
+        AccountMissingErr: Label 'The commission account is missing in the sales setup.', Comment = 'ESP="Falta la cuenta de comisiones en la configuración de ventas."';
+        NoInvoiceWarningMsg: Label 'Settled without invoice: the salesperson has no valid vendor or the total is not positive.', Comment = 'ESP="Liquidado sin factura: el vendedor no tiene un proveedor válido o el total no es positivo."';
+        NoPendingCommissionsMsg: Label 'No pending commissions.', Comment = 'ESP="Sin comisiones pendientes."';
 }

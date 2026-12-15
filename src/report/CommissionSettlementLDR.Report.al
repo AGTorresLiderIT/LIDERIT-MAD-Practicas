@@ -1,6 +1,6 @@
 report 52001 "Commission Settlement_LDR"
 {
-    Caption = 'Commission Settlement';
+    Caption = 'Commission Settlement', Comment = 'ESP="Liquidación de comisiones"';
     DefaultLayout = RDLC;
     RDLCLayout = './src/report/layout/CommissionSettlement.rdlc';
 
