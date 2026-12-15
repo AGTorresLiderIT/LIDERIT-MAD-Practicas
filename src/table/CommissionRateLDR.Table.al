@@ -29,7 +29,7 @@ table 52002 "Commission Rate_LDR"
     }
     keys
     {
-        key(PK; "Salesperson Code", "Item Category Code")
+        key(PK; "Salesperson Code", "Item Category Code", "Starting Date")
         {
             Clustered = true;
         }

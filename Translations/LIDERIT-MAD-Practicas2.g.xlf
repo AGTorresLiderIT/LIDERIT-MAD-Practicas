@@ -299,7 +299,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales&amp;ReceivablesSetup_LDR - Field N serie liquidacion comisiones_LDR - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 973292478 - EnumValue 108480551 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Factura</source>
+          <source>Abono</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum DocumentType_LDR - EnumValue Abono - Property Caption</note>
         </trans-unit>

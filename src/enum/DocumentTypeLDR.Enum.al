@@ -10,6 +10,6 @@ enum 52000 "DocumentType_LDR"
     }
     value(1; "Abono")
     {
-        Caption = 'Factura';
+        Caption = 'Abono';
     }
 }

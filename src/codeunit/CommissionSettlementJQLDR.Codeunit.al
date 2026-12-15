@@ -1,5 +1,6 @@
 namespace LIDERITMADPracticas.LIDERITMADPracticas;
 using System.Threading;
+using Microsoft.Sales.Setup;
 using Microsoft.CRM.Team;
 
 codeunit 52004 "Commission Settlement JQ_LDR"
@@ -18,6 +19,8 @@ codeunit 52004 "Commission Settlement JQ_LDR"
         Vendedor: Record "Salesperson/Purchaser";
         SettleCommissions: Codeunit SettleCommissions_LDR;
         Log: Record "Commission Process Log_LDR";
+        SalesSetup: Record "Sales & Receivables Setup"; // NUEVO (punto 5)
+        CommissionEntry: Record "Commission Entry_LDR"; // NUEVO (punto 6)
         MensajeAviso: Text;
         RunId: Guid;
         Start: DateTime;
@@ -31,6 +34,10 @@ codeunit 52004 "Commission Settlement JQ_LDR"
         //Comprobacion parameter string
 
         Parametros := UpperCase(Rec."Parameter String");
+
+        if Parametros = '' then
+            Parametros := 'FACTURA=SI;DIAS=0';
+
         Separador := StrPos(Parametros, ';');
 
         if Separador = 0 then begin
@@ -56,8 +63,30 @@ codeunit 52004 "Commission Settlement JQ_LDR"
         //Ultimo dia del anterior mes
         FechaHasta := CalcDate('<-CM-1D>', Today()) - Dias;
 
+        SalesSetup.Get();
+        if SalesSetup."N serie liquidacion comisiones_LDR" = '' then
+            Error('Falta la serie de liquidaciones en la configuración de ventas.');
+        if (Factura = 'FACTURA=SI') and (SalesSetup."Cuenta comisiones_LDR" = '') then
+            Error('Falta la cuenta de comisiones en la configuración de ventas.');
+
         MensajeAviso := 'AVISO: El vendedor no tiene proveedor o no tiene importe total';
         RunId := CreateGuid();
+
+        // NUEVO (punto 6): si no hay nada pendiente, se deja constancia y se termina
+        CommissionEntry.SetRange(Liquidated, false);
+        CommissionEntry.SetFilter("Posting Date", '<=%1', FechaHasta);
+        CommissionEntry.SetFilter("Salesperson Code", '<>%1', '');   // ← NUEVA: solo los que tienen vendedor
+        if CommissionEntry.IsEmpty() then begin
+            Log.Init();
+            Log."Run ID" := RunId;
+            Log."Start Date-Time" := CurrentDateTime();
+            Log."End Date-Time" := CurrentDateTime();
+            Log.Status := Log.Status::Aviso;
+            Log.Message := 'Sin comisiones pendientes';
+            Log."User ID" := CopyStr(UserId(), 1, 50);
+            Log.Insert();
+            exit;
+        end;
 
         if Vendedor.FindSet() then
             repeat

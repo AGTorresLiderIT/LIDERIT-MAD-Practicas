@@ -132,9 +132,8 @@ page 52003 "List Commission Rate_LDR"
                 TempErrores.Insert();
                 NumErrores += 1;
             end else
-                if Tarifa.Get(CodVendedor, CodCategoria) then begin
+                if Tarifa.Get(CodVendedor, CodCategoria, Fecha) then begin
                     Tarifa."Commission %" := Porcentaje;
-                    Tarifa."Starting Date" := Fecha;
                     Tarifa.Modify();
                     NumModificadas += 1;
                 end else begin
