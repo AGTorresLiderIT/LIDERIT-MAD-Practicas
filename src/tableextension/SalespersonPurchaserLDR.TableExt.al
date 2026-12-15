@@ -7,7 +7,7 @@ tableextension 52001 "Salesperson/Purchaser_LDR" extends "Salesperson/Purchaser"
             Caption = 'Pending Commission (LCY)', Comment = 'ESP="Comisión pendiente (DL)"';
             FieldClass = FlowField;
             Editable = false;
-            CalcFormula = sum("Commission Entry_LDR"."Commission Amount (LCY)" where(Liquidated = const(false)));
+            CalcFormula = sum("Commission Entry_LDR"."Commission Amount (LCY)" where("Salesperson Code" = field(Code), Liquidated = const(false)));
         }
         field(52001; "N Proveedor_LDR"; Code[20])
         {
